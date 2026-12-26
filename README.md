@@ -29,7 +29,7 @@
   - **Montage** complet et **câblage de scène** rigoureux.
   - Maîtrise des consoles de mixage **analogiques** et **numériques** (ex: Behringer XR18, X32 et autres).
   - Réglage des balances, gestion des micros et routage des signaux.
-- **Systèmes & Numérique (STI2D SIN) :** Programmation et intégration matérielle (C++, Arduino, notions de Python et de gestion de version Git).
+- **Systèmes & Numérique (STI2D SIN) :** Programmation et intégration matérielle (C++, Arduino, notions de Python et de gestion de version Git, de SQL, PHP, HTML, CSS).
 - **Systèmes d'exploitation :** Utilisation et bases de l'environnement Linux (Ubuntu), Windows 11. Ainsi que l'installation de système d'exploitation Linux sur ordinateur portable et fixe. 
 - **Méthode & Sécurité :** Rigueur dans l'installation, respect des consignes de sécurité, travail d'équipe et autonomie en milieu professionnel.
 
